@@ -1,31 +1,33 @@
 {
-  "generated_at": "2026-12-09T14:56:18Z",
+  "generated_at": "2026-12-09T15:38:06Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
-  "primary": "王二小",
+  "primary": "俊哥",
+  "version": "v2.3.0",
+  "cloud_drive_policy": "exclude_explicit_dependencies",
   "sites": 160,
-  "parses": 32,
-  "lives": 19,
+  "parses": 45,
+  "lives": 23,
   "sources": [
-    {
-      "id": "pref-001",
-      "name": "王二小",
-      "group": "pref",
-      "url": "https://9280.kstore.vip/newwex.json",
-      "primary": true,
-      "sites_added": 97,
-      "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg"
-    },
     {
       "id": "pref-006",
       "name": "俊哥",
       "group": "pref",
       "url": "http://home.jundie.top:81/top98.json",
-      "primary": false,
-      "sites_added": 22,
-      "sites_skipped": 2,
+      "primary": true,
+      "sites_added": 23,
+      "sites_skipped": 1,
       "spider": "http://home.jundie.top:81/jar/top98_1.jar"
+    },
+    {
+      "id": "back-034",
+      "name": "神秘大佬",
+      "group": "back",
+      "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "primary": false,
+      "sites_added": 123,
+      "sites_skipped": 38,
+      "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
     },
     {
       "id": "back-017",
@@ -33,19 +35,29 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
-      "sites_added": 111,
-      "sites_skipped": 1,
+      "sites_added": 108,
+      "sites_skipped": 4,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
     {
-      "id": "back-018",
-      "name": "牛二",
+      "id": "back-035",
+      "name": "潇洒Github备用",
       "group": "back",
-      "url": "https://9280.kstore.space/newwex.json",
+      "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "primary": false,
-      "sites_added": 97,
-      "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg"
+      "sites_added": 108,
+      "sites_skipped": 4,
+      "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/spider.jar"
+    },
+    {
+      "id": "back-038",
+      "name": "金鹰",
+      "group": "back",
+      "url": "http://550.3vcn.work/wdjyys.json",
+      "primary": false,
+      "sites_added": 99,
+      "sites_skipped": 7,
+      "spider": "http://550.3vcn.work/lib/fan.txt"
     },
     {
       "id": "back-032",
@@ -53,8 +65,8 @@
       "group": "back",
       "url": "https://9280.kstore.space/wex.json",
       "primary": false,
-      "sites_added": 97,
-      "sites_skipped": 0,
+      "sites_added": 96,
+      "sites_skipped": 1,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg"
     },
     {
@@ -93,8 +105,8 @@
       "group": "back",
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
       "primary": false,
-      "sites_added": 36,
-      "sites_skipped": 0,
+      "sites_added": 31,
+      "sites_skipped": 5,
       "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
@@ -103,8 +115,8 @@
       "group": "back",
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "primary": false,
-      "sites_added": 34,
-      "sites_skipped": 0,
+      "sites_added": 29,
+      "sites_skipped": 5,
       "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
