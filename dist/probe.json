@@ -1,9 +1,11 @@
 {
-  "generated_at": "2026-12-09T09:00:41Z",
+  "version": "v2.1.0",
+  "generated_at": "2026-12-09T14:56:09Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "count": 38,
-  "up": 22,
+  "up": 15,
+  "uncertain": 0,
   "items": [
     {
       "id": "pref-001",
@@ -12,9 +14,11 @@
       "url": "https://9280.kstore.vip/newwex.json",
       "desc": "混合线路，以网盘(4K)为主，适合网盘VIP用户",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 432,
-      "kind": "ok",
+      "ms": 420,
+      "kind": "tvbox_config",
+      "detail": "97/97 site entries have name/key and api",
       "error": ""
     },
     {
@@ -24,9 +28,11 @@
       "url": "https://tv.xn--yhqu5zs87a.top",
       "desc": "常规线路，推荐瓜子、金牌等线路",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 170,
-      "kind": "suspect",
+      "ms": 171,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -36,9 +42,11 @@
       "url": "http://www.饭太硬.net/tv",
       "desc": "混合线路，推荐荐片等线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 0,
+      "ms": 8,
       "kind": "error",
+      "detail": "",
       "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 4-6: ordinal not in range(256)"
     },
     {
@@ -48,9 +56,11 @@
       "url": "http://肥猫.net/",
       "desc": "混合线路，推荐肥猫、瓜子、金牌等线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 0,
+      "ms": 8,
       "kind": "error",
+      "detail": "",
       "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-1: ordinal not in range(256)"
     },
     {
@@ -60,9 +70,11 @@
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "desc": "常规线路，启蒙、少儿、小/初/高",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 769,
-      "kind": "suspect",
+      "ms": 903,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -72,9 +84,11 @@
       "url": "http://home.jundie.top:81/top98.json",
       "desc": "常规线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 902,
-      "kind": "ok",
+      "ms": 797,
+      "kind": "tvbox_config",
+      "detail": "24/24 site entries have name/key and api",
       "error": ""
     },
     {
@@ -83,10 +97,12 @@
       "group": "pref",
       "url": "http://xhztv.top/xhz",
       "desc": "常规线路",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 275,
-      "kind": "ok",
+      "ms": 227,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -96,9 +112,11 @@
       "url": "https://9xi4o.tk/0725.json",
       "desc": "混合线路，可用性较差",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 111,
+      "ms": 178,
       "kind": "error",
+      "detail": "",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -108,9 +126,11 @@
       "url": "https://ym.wya6.cn/",
       "desc": "混合线路，若不用网盘的话可以选排序靠后的线路，画质较高",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 356,
+      "ms": 757,
       "kind": "error",
+      "detail": "",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -120,9 +140,11 @@
       "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
       "desc": "常规影视线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 511,
+      "ms": 554,
       "kind": "error",
+      "detail": "",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--sdds-rp5imh.v.nxog.top'. (_ssl.c:1011)>"
     },
     {
@@ -131,10 +153,12 @@
       "group": "back",
       "url": "http://xhztv.top/4k.json",
       "desc": "4K高清线路",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 147,
-      "kind": "ok",
+      "ms": 33,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -144,9 +168,11 @@
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "desc": "综合影视源",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 1462,
-      "kind": "ok",
+      "ms": 1643,
+      "kind": "tvbox_config",
+      "detail": "34/34 site entries have name/key and api",
       "error": ""
     },
     {
@@ -156,9 +182,11 @@
       "url": "https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv",
       "desc": "欧歌免费公用线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 0,
+      "ms": 5,
       "kind": "error",
+      "detail": "",
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 18-22: ordinal not in range(128)"
     },
     {
@@ -168,9 +196,11 @@
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
       "desc": "王二小备用线路",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 835,
-      "kind": "suspect",
+      "ms": 861,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -180,9 +210,11 @@
       "url": "http://tv.999888987.xyz",
       "desc": "王二小网盘备用源",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 720,
-      "kind": "suspect",
+      "ms": 501,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -192,9 +224,11 @@
       "url": "https://qist.wyfc.qzz.io/fty.json",
       "desc": "混合线路，推荐荐片等线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 137,
-      "kind": "ok",
+      "ms": 104,
+      "kind": "tvbox_config",
+      "detail": "50/50 site entries have name/key and api",
       "error": ""
     },
     {
@@ -204,9 +238,11 @@
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "desc": "综合高清线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 73,
-      "kind": "ok",
+      "ms": 86,
+      "kind": "tvbox_config",
+      "detail": "112/112 site entries have name/key and api",
       "error": ""
     },
     {
@@ -216,9 +252,11 @@
       "url": "https://9280.kstore.space/newwex.json",
       "desc": "网盘4K混合线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 408,
-      "kind": "ok",
+      "ms": 312,
+      "kind": "tvbox_config",
+      "detail": "97/97 site entries have name/key and api",
       "error": ""
     },
     {
@@ -228,9 +266,11 @@
       "url": "http://xn--5mqx81b535a.com/",
       "desc": "通用影视线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 322,
+      "ms": 238,
       "kind": "error",
+      "detail": "",
       "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
     },
     {
@@ -240,9 +280,11 @@
       "url": "http://fmys.top/fmys.json",
       "desc": "综合聚合线路",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 1281,
+      "ms": 1451,
       "kind": "error",
+      "detail": "",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -251,10 +293,12 @@
       "group": "back",
       "url": "https://fty.888484.xyz/tv",
       "desc": "饭太硬备用访问地址",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 488,
-      "kind": "text",
+      "ms": 349,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -264,9 +308,11 @@
       "url": "https://www.iyouhun.com/tv/wex",
       "desc": "全新综合聚合源",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 2186,
-      "kind": "suspect",
+      "ms": 1934,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -275,10 +321,12 @@
       "group": "back",
       "url": "https://raw.liucn.cc/box/m.json",
       "desc": "稳定通用影视源",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 218,
-      "kind": "ok",
+      "ms": 283,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -288,9 +336,11 @@
       "url": "https://tv.203511.xyz/0821.json",
       "desc": "荐片高清专用线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 92,
-      "kind": "ok",
+      "ms": 99,
+      "kind": "tvbox_config",
+      "detail": "36/36 site entries have name/key and api",
       "error": ""
     },
     {
@@ -300,9 +350,11 @@
       "url": "http://124.223.214.31:8/api.json",
       "desc": "自建本地接口源",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 419,
-      "kind": "ok",
+      "ms": 371,
+      "kind": "tvbox_config",
+      "detail": "2/2 site entries have name/key and api",
       "error": ""
     },
     {
@@ -312,9 +364,11 @@
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
       "desc": "VIP付费影视线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 1564,
-      "kind": "ok",
+      "ms": 2337,
+      "kind": "tvbox_config",
+      "detail": "36/36 site entries have name/key and api",
       "error": ""
     },
     {
@@ -324,9 +378,11 @@
       "url": "http://47.96.82.41:5188/api.json",
       "desc": "本地端口服务接口",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 661,
-      "kind": "ok",
+      "ms": 548,
+      "kind": "tvbox_config",
+      "detail": "90/90 site entries have name/key and api",
       "error": ""
     },
     {
@@ -336,9 +392,11 @@
       "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
       "desc": "Gist托管备用源",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 98,
-      "kind": "ok",
+      "ms": 130,
+      "kind": "tvbox_config",
+      "detail": "1/1 site entries have name/key and api",
       "error": ""
     },
     {
@@ -347,10 +405,12 @@
       "group": "back",
       "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
       "desc": "Github静态加速源",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 46,
-      "kind": "ok",
+      "ms": 76,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -359,11 +419,13 @@
       "group": "back",
       "url": "https://6800.kstore.vip/fish.json",
       "desc": "鱼影视专用线路",
-      "ok": true,
-      "status": 200,
-      "ms": 376,
-      "kind": "ok",
-      "error": ""
+      "ok": false,
+      "state": "invalid",
+      "status": 0,
+      "ms": 259,
+      "kind": "error",
+      "detail": "",
+      "error": "HTTPError: HTTP Error 401: "
     },
     {
       "id": "back-031",
@@ -372,9 +434,11 @@
       "url": "http://www.xn--sss604efuw.net/tv",
       "desc": "长期稳定通用线路",
       "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 582,
-      "kind": "suspect",
+      "ms": 976,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -384,9 +448,11 @@
       "url": "https://9280.kstore.space/wex.json",
       "desc": "牛二同站备用wex源",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 354,
-      "kind": "ok",
+      "ms": 311,
+      "kind": "tvbox_config",
+      "detail": "97/97 site entries have name/key and api",
       "error": ""
     },
     {
@@ -395,10 +461,12 @@
       "group": "back",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
       "desc": "SVIP高清影视托管源",
-      "ok": true,
+      "ok": false,
+      "state": "invalid",
       "status": 200,
-      "ms": 125,
-      "kind": "text",
+      "ms": 102,
+      "kind": "invalid",
+      "detail": "response is not valid JSON",
       "error": ""
     },
     {
@@ -408,9 +476,11 @@
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "desc": "Github加速聚合综合源",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 87,
-      "kind": "ok",
+      "ms": 221,
+      "kind": "tvbox_config",
+      "detail": "161/161 site entries have name/key and api",
       "error": ""
     },
     {
@@ -420,9 +490,11 @@
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "desc": "潇洒线路镜像加速地址",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 111,
-      "kind": "ok",
+      "ms": 207,
+      "kind": "tvbox_config",
+      "detail": "112/112 site entries have name/key and api",
       "error": ""
     },
     {
@@ -432,9 +504,11 @@
       "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
       "desc": "Bitbucket托管苹果影视源",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 273,
+      "ms": 235,
       "kind": "error",
+      "detail": "",
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -444,9 +518,11 @@
       "url": "https://raw.gitcode.com/jvftibcs-jbduyh/021/raw/main/18.json",
       "desc": "国内Gitee类静态影视接口",
       "ok": false,
+      "state": "invalid",
       "status": 0,
-      "ms": 1025,
+      "ms": 1078,
       "kind": "error",
+      "detail": "",
       "error": "HTTPError: HTTP Error 418: "
     },
     {
@@ -456,9 +532,11 @@
       "url": "http://550.3vcn.work/wdjyys.json",
       "desc": "金鹰影视专用聚合线路",
       "ok": true,
+      "state": "valid",
       "status": 200,
-      "ms": 2163,
-      "kind": "ok",
+      "ms": 2889,
+      "kind": "tvbox_config",
+      "detail": "106/106 site entries have name/key and api",
       "error": ""
     }
   ]

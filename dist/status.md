@@ -1,47 +1,49 @@
-# 接口探测状态
+# TVBox 接口探测状态
 
-- 官网：https://www.tvbox.org/
-- 仓库：https://github.com/TVboxorg/TVbox
-- 生成时间（UTC）：`2026-12-09T09:00:41Z`
-- 可用：**22** / 38
+- 版本：**v2.1.0**
+- 生成时间（UTC）：`2026-12-09T14:56:09Z`
+- 严格通过：**15 / 38**
+- 格式待确认：**0**
 
-| 状态 | 分组 | 名称 | 耗时 | 说明 |
-| --- | --- | --- | --- | --- |
-| UP | pref | 王二小 | 432ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
-| DOWN | pref | 菜妮丝 | 170ms | 常规线路，推荐瓜子、金牌等线路 |
-| DOWN | pref | 饭太硬 | 0ms | 混合线路，推荐荐片等线路 |
-| DOWN | pref | 肥猫 | 0ms | 混合线路，推荐肥猫、瓜子、金牌等线路 |
-| DOWN | pref | 少儿频道 | 769ms | 常规线路，启蒙、少儿、小/初/高 |
-| UP | pref | 俊哥 | 902ms | 常规线路 |
-| UP | pref | 小盒子 | 275ms | 常规线路 |
-| DOWN | pref | 4k云盘接口 | 111ms | 混合线路，可用性较差 |
-| DOWN | pref | 无意云 | 356ms | 混合线路，若不用网盘的话可以选排序靠后的线路，画质较高 |
-| DOWN | pref | 欧歌接口 | 511ms | 常规影视线路 |
-| UP | back | 小盒子4K | 147ms | 4K高清线路 |
-| UP | back | 二月红接口 | 1462ms | 综合影视源 |
-| DOWN | back | 欧歌免费 | 0ms | 欧歌免费公用线路 |
-| DOWN | back | 王二小接口 | 835ms | 王二小备用线路 |
-| DOWN | back | 王二小放牛娃 | 720ms | 王二小网盘备用源 |
-| UP | back | 饭太硬 | 137ms | 混合线路，推荐荐片等线路 |
-| UP | back | 潇洒 | 73ms | 综合高清线路 |
-| UP | back | 牛二 | 408ms | 网盘4K混合线路 |
-| DOWN | back | uuccc | 322ms | 通用影视线路 |
-| DOWN | back | fmys | 1281ms | 综合聚合线路 |
-| UP | back | 饭太硬备用 | 488ms | 饭太硬备用访问地址 |
-| DOWN | back | 新接口 | 2186ms | 全新综合聚合源 |
-| UP | back | ok线路1 | 218ms | 稳定通用影视源 |
-| UP | back | 荐片 | 92ms | 荐片高清专用线路 |
-| UP | back | my interface | 419ms | 自建本地接口源 |
-| UP | back | 1号VIP源 | 1564ms | VIP付费影视线路 |
-| UP | back | 软件内置源 | 661ms | 本地端口服务接口 |
-| UP | back | ok线路2 | 98ms | Gist托管备用源 |
-| UP | back | 11号托管源 | 46ms | Github静态加速源 |
-| UP | back | 摸鱼儿 | 376ms | 鱼影视专用线路 |
-| DOWN | back | sss公用源 | 582ms | 长期稳定通用线路 |
-| UP | back | 牛儿 | 354ms | 牛二同站备用wex源 |
-| UP | back | 拾光 | 125ms | SVIP高清影视托管源 |
-| UP | back | 神秘大佬 | 87ms | Github加速聚合综合源 |
-| UP | back | 潇洒Github备用 | 111ms | 潇洒线路镜像加速地址 |
-| DOWN | back | 小苹果线路 | 273ms | Bitbucket托管苹果影视源 |
-| DOWN | back | 66号GitCode源 | 1025ms | 国内Gitee类静态影视接口 |
-| UP | back | 金鹰 | 2163ms | 金鹰影视专用聚合线路 |
+| 检测 | 分组 | 名称 | 耗时 | 结果说明 |
+| --- | --- | --- | ---: | --- |
+| 通过 | pref | 王二小 | 420ms | 97/97 site entries have name/key and api |
+| 未通过 | pref | 菜妮丝 | 171ms | response is not valid JSON |
+| 未通过 | pref | 饭太硬 | 8ms | UnicodeEncodeError: 'latin-1' codec can't encode characters in position 4-6: ordinal not i |
+| 未通过 | pref | 肥猫 | 8ms | UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-1: ordinal not i |
+| 未通过 | pref | 少儿频道 | 903ms | response is not valid JSON |
+| 通过 | pref | 俊哥 | 797ms | 24/24 site entries have name/key and api |
+| 未通过 | pref | 小盒子 | 227ms | response is not valid JSON |
+| 未通过 | pref | 4k云盘接口 | 178ms | URLError: <urlopen error [Errno -2] Name or service not known> |
+| 未通过 | pref | 无意云 | 757ms | URLError: <urlopen error [Errno -2] Name or service not known> |
+| 未通过 | pref | 欧歌接口 | 554ms | URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn |
+| 未通过 | back | 小盒子4K | 33ms | response is not valid JSON |
+| 通过 | back | 二月红接口 | 1643ms | 34/34 site entries have name/key and api |
+| 未通过 | back | 欧歌免费 | 5ms | UnicodeEncodeError: 'ascii' codec can't encode characters in position 18-22: ordinal not i |
+| 未通过 | back | 王二小接口 | 861ms | response is not valid JSON |
+| 未通过 | back | 王二小放牛娃 | 501ms | response is not valid JSON |
+| 通过 | back | 饭太硬 | 104ms | 50/50 site entries have name/key and api |
+| 通过 | back | 潇洒 | 86ms | 112/112 site entries have name/key and api |
+| 通过 | back | 牛二 | 312ms | 97/97 site entries have name/key and api |
+| 未通过 | back | uuccc | 238ms | ConnectionResetError: [Errno 104] Connection reset by peer |
+| 未通过 | back | fmys | 1451ms | HTTPError: HTTP Error 404: Not Found |
+| 未通过 | back | 饭太硬备用 | 349ms | response is not valid JSON |
+| 未通过 | back | 新接口 | 1934ms | response is not valid JSON |
+| 未通过 | back | ok线路1 | 283ms | response is not valid JSON |
+| 通过 | back | 荐片 | 99ms | 36/36 site entries have name/key and api |
+| 通过 | back | my interface | 371ms | 2/2 site entries have name/key and api |
+| 通过 | back | 1号VIP源 | 2337ms | 36/36 site entries have name/key and api |
+| 通过 | back | 软件内置源 | 548ms | 90/90 site entries have name/key and api |
+| 通过 | back | ok线路2 | 130ms | 1/1 site entries have name/key and api |
+| 未通过 | back | 11号托管源 | 76ms | response is not valid JSON |
+| 未通过 | back | 摸鱼儿 | 259ms | HTTPError: HTTP Error 401:  |
+| 未通过 | back | sss公用源 | 976ms | response is not valid JSON |
+| 通过 | back | 牛儿 | 311ms | 97/97 site entries have name/key and api |
+| 未通过 | back | 拾光 | 102ms | response is not valid JSON |
+| 通过 | back | 神秘大佬 | 221ms | 161/161 site entries have name/key and api |
+| 通过 | back | 潇洒Github备用 | 207ms | 112/112 site entries have name/key and api |
+| 未通过 | back | 小苹果线路 | 235ms | HTTPError: HTTP Error 404: Not Found |
+| 未通过 | back | 66号GitCode源 | 1078ms | HTTPError: HTTP Error 418:  |
+| 通过 | back | 金鹰 | 2889ms | 106/106 site entries have name/key and api |
+
+> 通过仅表示探测时接口可访问且配置结构符合基本 TVBox sites 格式，不保证具体影片、解析线路或播放源可用。
