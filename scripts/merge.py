@@ -322,6 +322,9 @@ def main() -> int:
         added = 0
         skipped = 0
         for site in cfg.get("sites") or []:
+            if needs_cloud_drive_site(site):
+                skipped += 1
+                continue
             adapted = adapt_site(
                 site,
                 source_id=sid,
