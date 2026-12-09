@@ -1291,15 +1291,6 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
-      "name": "live",
-      "type": 0,
-      "url": "aHR0cDovLzU1MC4zdmNuLndvcmsvanl0di5qc29u",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
       "name": "Kimentanm",
       "type": 0,
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
@@ -1357,30 +1348,6 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "快直播体育(python)",
-      "type": 3,
-      "api": "http://urlzf.zone.id/tvjk/kzbty.py",
-      "ext": {}
-    },
-    {
-      "name": "yoo体育(python)",
-      "type": 3,
-      "api": "http://urlzf.zone.id/tvjk/yoozb.py",
-      "ext": {}
-    },
-    {
-      "name": "360pai",
-      "type": 3,
-      "api": "http://urlzf.zone.id/tvjk/360pai.py",
-      "ext": {}
-    },
-    {
-      "name": "515001",
-      "type": 3,
-      "api": "http://urlzf.zone.id/tvjk/515001.py",
-      "ext": {}
-    },
-    {
       "name": "88KQ",
       "url": "http://php.cqshushu.ggff.net/kqt.php?公众号【医工学习日志】",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
@@ -1409,13 +1376,24 @@
       "playerType": 1
     },
     {
-      "name": "直播源",
-      "type": 0
+      "name": "综合直播（每日检测）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8"
+    },
+    {
+      "name": "央视直播（每日检测）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8"
+    },
+    {
+      "name": "卫视直播（每日检测）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8"
     }
   ],
   "homepage": "https://www.tvbox.org/",
   "warning": "聚合自公开接口，已排除明确依赖网盘授权的接口；普通在线播放线路优先保留。仅供学习交流。",
-  "version": "v2.4.0",
+  "version": "v2.5.0",
   "rules": [
     {
       "host": "www.6080dy1.com",

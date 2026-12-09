@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T15:48:32Z",
+  "generated_at": "2026-12-09T15:57:29Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
-  "version": "v2.4.0",
+  "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
   "sites": 43,
   "parses": 12,
-  "lives": 23,
+  "lives": 20,
   "sources": [
     {
       "id": "pref-006",
