@@ -22,13 +22,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Validate and build outputs
         run: python3 scripts/direct_streams.py
-      - name: Commit generated files
+      - name: Commit generated files safely
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dist/direct-live.m3u dist/direct-tvbox.json dist/direct-health.json dist/direct-media.json
@@ -37,4 +40,19 @@ jobs:
             exit 0
           fi
           git commit -m "chore(v2.0): refresh direct stream status"
-          git push
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Remote changed; rebasing generated outputs ($i/5)"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              git reset --soft origin/main
+              git add dist/direct-live.m3u dist/direct-tvbox.json dist/direct-health.json dist/direct-media.json
+              git commit -m "chore(v2.0): refresh direct stream status"
+            fi
+            sleep $((i * 2))
+          done
+          echo "Could not push generated outputs after retries"
+          exit 1
