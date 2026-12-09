@@ -1,6 +1,6 @@
 /**
  * TVbox12345 static subscription publisher
- * Version: v2.2.0
+ * Version: v2.4.0
  */
 export default {
   async fetch(request, env) {
