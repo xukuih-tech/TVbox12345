@@ -21,7 +21,7 @@ TIMEOUT = 18
 UA = "TVboxorg-TVbox-merge/1.0 (+https://www.tvbox.org/; +https://github.com/TVboxorg/TVbox)"
 MAX_SITES = 45  # lightweight TV profile: avoid oversized source lists
 MAX_SOURCES = 38  # inspect enabled sources before filtering
-VERSION = "v2.4.0"
+VERSION = "v2.5.0"
 
 # Remove sources/sites that explicitly depend on personal cloud-drive authorization.
 SOURCE_CLOUD_TERMS = ("网盘", "云盘", "阿里云盘", "夸克网盘", "百度网盘", "天翼云盘", "115网盘", "迅雷云盘", "123云盘", "pikpak")
@@ -382,6 +382,35 @@ def main() -> int:
                 "spider": spider_http(spider) or spider[:120],
             }
         )
+
+    # Keep only live entries with a real HTTP(S) playlist/API URL.
+    lives = [
+        live for live in lives
+        if isinstance(live, dict)
+        and isinstance(live.get("url"), str)
+        and live["url"].strip().startswith(("http://", "https://"))
+    ]
+
+    # Community-maintained playlists: daily refreshed and checked upstream.
+    # Keep the TVBox live menu lightweight with separate all/CCTV/province lists.
+    community_lives = [
+        {
+            "name": "综合直播（每日检测）",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
+        },
+        {
+            "name": "央视直播（每日检测）",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
+        },
+        {
+            "name": "卫视直播（每日检测）",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8",
+        },
+    ]
+    merge_list(lives, community_lives, lambda x: str(x.get("url") or x.get("name") or ""))
 
     # Limit parser entries as large parser lists slow down TV-side playback selection.
     parses = parses[:12]
