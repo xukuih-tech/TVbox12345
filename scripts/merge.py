@@ -425,7 +425,8 @@ def main() -> int:
         "parses": parses,
         "lives": lives,
         "homepage": "https://www.tvbox.org/",
-        "warning": "聚合自公开接口，已排除明确依赖网盘授权的接口；普通在线播放线路优先保留。仅供学习交流。",\n        "version": VERSION,
+        "warning": "聚合自公开接口，已排除明确依赖网盘授权的接口；普通在线播放线路优先保留。仅供学习交流。",
+        "version": VERSION,
     }
     if rules:
         official["rules"] = rules
@@ -448,7 +449,9 @@ def main() -> int:
         "homepage": "https://www.tvbox.org/",
         "repo": "https://github.com/TVboxorg/TVbox",
         "primary": meta_sources[0]["name"] if meta_sources else "",
-        "version": VERSION,\n        "cloud_drive_policy": "exclude_explicit_dependencies",\n        "sites": len(final_sites),
+        "version": VERSION,
+        "cloud_drive_policy": "exclude_explicit_dependencies",
+        "sites": len(final_sites),
         "parses": len(parses),
         "lives": len(lives),
         "sources": meta_sources,
