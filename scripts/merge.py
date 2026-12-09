@@ -19,9 +19,9 @@ OUT = ROOT / "dist" / "official.json"
 META = ROOT / "dist" / "merge-meta.json"
 TIMEOUT = 18
 UA = "TVboxorg-TVbox-merge/1.0 (+https://www.tvbox.org/; +https://github.com/TVboxorg/TVbox)"
-MAX_SITES = 160
-MAX_SOURCES = 38  # inspect all enabled sources so cloud-drive sources can be excluded before ranking
-VERSION = "v2.3.0"
+MAX_SITES = 45  # lightweight TV profile: avoid oversized source lists
+MAX_SOURCES = 38  # inspect enabled sources before filtering
+VERSION = "v2.4.0"
 
 # Remove sources/sites that explicitly depend on personal cloud-drive authorization.
 SOURCE_CLOUD_TERMS = ("网盘", "云盘", "阿里云盘", "夸克网盘", "百度网盘", "天翼云盘", "115网盘", "迅雷云盘", "123云盘", "pikpak")
@@ -198,6 +198,13 @@ def adapt_site(
 ) -> dict[str, Any] | None:
     if not isinstance(site, dict):
         return None
+    # Keep the lightweight TV-compatible CMS sources only. CSP/plugin sites
+    # often require external jars, device-specific runtimes, or extra auth.
+    try:
+        if int(site.get("type", -1)) == 3:
+            return None
+    except (TypeError, ValueError):
+        pass
     api = site.get("api")
     stype = site.get("type")
     try:
@@ -375,6 +382,9 @@ def main() -> int:
                 "spider": spider_http(spider) or spider[:120],
             }
         )
+
+    # Limit parser entries as large parser lists slow down TV-side playback selection.
+    parses = parses[:12]
 
     # Deduplicate sites by api+type or key
     sites_scored.sort(key=lambda x: x[0], reverse=True)
