@@ -20,7 +20,26 @@ META = ROOT / "dist" / "merge-meta.json"
 TIMEOUT = 18
 UA = "TVboxorg-TVbox-merge/1.0 (+https://www.tvbox.org/; +https://github.com/TVboxorg/TVbox)"
 MAX_SITES = 160
-MAX_SOURCES = 12  # fetch budget: pref first, then back
+MAX_SOURCES = 38  # inspect all enabled sources so cloud-drive sources can be excluded before ranking
+VERSION = "v2.3.0"
+
+# Remove sources/sites that explicitly depend on personal cloud-drive authorization.
+SOURCE_CLOUD_TERMS = ("网盘", "云盘", "阿里云盘", "夸克网盘", "百度网盘", "天翼云盘", "115网盘", "迅雷云盘", "123云盘", "pikpak")
+SITE_CLOUD_TERMS = ("网盘", "阿里云", "夸克", "百度网盘", "天翼云", "115网盘", "迅雷云", "123云盘", "pikpak", "uc网盘")
+
+
+def needs_cloud_drive_source(src: dict) -> bool:
+    text = " ".join(str(src.get(k) or "") for k in ("name", "desc", "url")).lower()
+    return any(term.lower() in text for term in SOURCE_CLOUD_TERMS)
+
+
+def needs_cloud_drive_site(site: dict) -> bool:
+    # Inspect descriptive/config fields only; avoid deleting ordinary sites merely
+    # because their key contains a generic word such as “盘库”.
+    fields = ("name", "api", "ext", "jar", "备注", "类型", "type")
+    text = " ".join(str(site.get(k) or "") for k in fields).lower()
+    return any(term.lower() in text for term in SITE_CLOUD_TERMS)
+
 
 
 def strip_json_noise(text: str) -> str:
@@ -224,7 +243,7 @@ def merge_list(dst: list, src: list, keyfn) -> None:
 
 
 def pick_sources(items: list[dict]) -> list[dict]:
-    up = [x for x in items if x.get("ok")]
+    up = [x for x in items if x.get("ok") and not needs_cloud_drive_source(x)]
     pref = [x for x in up if x.get("group") == "pref"]
     back = [x for x in up if x.get("group") != "pref"]
     ordered = pref + back
@@ -406,7 +425,7 @@ def main() -> int:
         "parses": parses,
         "lives": lives,
         "homepage": "https://www.tvbox.org/",
-        "warning": "聚合自公开接口，自动筛选；若部分站失效请换多仓或单线路。仅供学习交流。",
+        "warning": "聚合自公开接口，已排除明确依赖网盘授权的接口；普通在线播放线路优先保留。仅供学习交流。",\n        "version": VERSION,
     }
     if rules:
         official["rules"] = rules
@@ -429,7 +448,7 @@ def main() -> int:
         "homepage": "https://www.tvbox.org/",
         "repo": "https://github.com/TVboxorg/TVbox",
         "primary": meta_sources[0]["name"] if meta_sources else "",
-        "sites": len(final_sites),
+        "version": VERSION,\n        "cloud_drive_policy": "exclude_explicit_dependencies",\n        "sites": len(final_sites),
         "parses": len(parses),
         "lives": len(lives),
         "sources": meta_sources,
