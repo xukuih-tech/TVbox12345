@@ -7,7 +7,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERSION = "v2.3.0"
+VERSION = "v2.4.0"
 ROOT = Path(__file__).resolve().parents[1]
 PROBE = ROOT / "dist" / "probe.json"
 DIST = ROOT / "dist"
