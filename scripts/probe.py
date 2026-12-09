@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe TVBox interface URLs from sources.yaml."""
+"""Strictly probe TVBox source endpoints; HTTP 200 alone is not a pass."""
 from __future__ import annotations
 
 import json
@@ -11,11 +11,12 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+VERSION = "v2.1.0"
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "sources.yaml"
 OUT = ROOT / "dist" / "probe.json"
 TIMEOUT = 12
-UA = "TVboxorg-TVbox-probe/1.0 (+https://www.tvbox.org/; +https://github.com/TVboxorg/TVbox)"
+UA = "TVboxorg-TVbox-probe/2.1 (+https://github.com/xukuih-tech/TVbox12345)"
 
 
 def load_sources(path: Path) -> list[dict]:
@@ -36,55 +37,64 @@ def load_sources(path: Path) -> list[dict]:
         key, val = m.group(1), m.group(2).strip()
         if val.startswith('"') and val.endswith('"'):
             val = val[1:-1].replace('\\"', '"')
-        if key == "enabled":
-            cur[key] = val.lower() == "true"
-        else:
-            cur[key] = val
+        cur[key] = val.lower() == "true" if key == "enabled" else val
     if cur:
         items.append(cur)
     return items
 
 
-def looks_like_config(body: bytes, content_type: str) -> str:
-    sample = body[:8000].lstrip()
-    ct = (content_type or "").lower()
-    text = sample.decode("utf-8", errors="replace")
-    if "json" in ct or text.startswith("{") or text.startswith("["):
-        if re.search(r'"(sites|lives|spider|parses|wallpaper)"\s*:', text):
-            return "ok"
-        if text.startswith("{") or text.startswith("["):
-            return "json"
-        return "suspect"
-    if "http" in text[:200] and (".json" in text or "sites" in text):
-        return "text"
-    return "suspect"
+def inspect_config(body: bytes, content_type: str) -> tuple[str, str]:
+    sample = body[:2_000_000].decode("utf-8-sig", errors="replace").strip()
+    if not sample:
+        return "invalid", "empty response"
+    try:
+        data = json.loads(sample)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        if sample.startswith(("http://", "https://")):
+            return "uncertain", "plain URL list, not a verified TVBox config"
+        return "invalid", "response is not valid JSON"
+    if not isinstance(data, dict):
+        return "invalid", "JSON root must be an object"
+    sites = data.get("sites")
+    if not isinstance(sites, list) or not sites:
+        # Other recognized keys can occur in partial/legacy configs, but are
+        # not enough to certify the source as a complete searchable API.
+        if any(k in data for k in ("lives", "parses", "spider", "wallpaper")):
+            return "uncertain", "recognized TVBox fields, but no non-empty sites array"
+        return "invalid", "JSON has no non-empty sites array"
+    good_sites = 0
+    for site in sites:
+        if not isinstance(site, dict):
+            continue
+        name = site.get("name") or site.get("key")
+        api = site.get("api")
+        if isinstance(name, str) and name.strip() and isinstance(api, str) and api.strip():
+            good_sites += 1
+    if good_sites == 0:
+        return "invalid", "sites array has no entries with name/key and api"
+    return "valid", f"{good_sites}/{len(sites)} site entries have name/key and api"
 
 
 def probe_one(url: str) -> dict:
-    ctx = ssl.create_default_context()
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     t0 = time.time()
     try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
-            raw = resp.read(65536)
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json,text/plain,*/*"})
+        with urllib.request.urlopen(req, timeout=TIMEOUT, context=ssl.create_default_context()) as resp:
+            raw = resp.read(2_000_000)
             ms = int((time.time() - t0) * 1000)
-            kind = looks_like_config(raw, resp.headers.get("Content-Type", ""))
-            code = getattr(resp, "status", None) or resp.getcode()
+            code = int(getattr(resp, "status", None) or resp.getcode())
+            state, detail = inspect_config(raw, resp.headers.get("Content-Type", ""))
             return {
-                "ok": 200 <= int(code) < 400 and kind in ("ok", "json", "text"),
-                "status": int(code),
-                "ms": ms,
-                "kind": kind,
-                "error": "",
+                "ok": 200 <= code < 300 and state == "valid",
+                "state": state if 200 <= code < 300 else "invalid",
+                "status": code, "ms": ms, "kind": "tvbox_config" if state == "valid" else state,
+                "detail": detail, "error": "",
             }
-    except Exception as e:
-        ms = int((time.time() - t0) * 1000)
+    except Exception as exc:
         return {
-            "ok": False,
-            "status": 0,
-            "ms": ms,
-            "kind": "error",
-            "error": f"{type(e).__name__}: {e}"[:200],
+            "ok": False, "state": "invalid", "status": 0,
+            "ms": int((time.time() - t0) * 1000), "kind": "error",
+            "detail": "", "error": f"{type(exc).__name__}: {exc}"[:200],
         }
 
 
@@ -93,30 +103,27 @@ def main() -> int:
     results = []
     for i, src in enumerate(sources, 1):
         print(f"[{i}/{len(sources)}] {src.get('name')} ...", flush=True)
-        r = probe_one(src["url"])
-        results.append(
-            {
-                "id": src["id"],
-                "name": src.get("name", ""),
-                "group": src.get("group", ""),
-                "url": src["url"],
-                "desc": src.get("desc", ""),
-                **r,
-            }
-        )
-        print(f"  -> ok={r['ok']} status={r['status']} {r['ms']}ms {r['kind']}", flush=True)
+        result = probe_one(src["url"])
+        results.append({
+            "id": src["id"], "name": src.get("name", ""),
+            "group": src.get("group", ""), "url": src["url"],
+            "desc": src.get("desc", ""), **result,
+        })
+        print(f"  -> {result['state']} status={result['status']} {result['ms']}ms {result['detail'] or result['error']}", flush=True)
 
     payload = {
+        "version": VERSION,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "homepage": "https://www.tvbox.org/",
         "repo": "https://github.com/TVboxorg/TVbox",
         "count": len(results),
         "up": sum(1 for x in results if x["ok"]),
+        "uncertain": sum(1 for x in results if x["state"] == "uncertain"),
         "items": results,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote {OUT} up={payload['up']}/{payload['count']}")
+    print(f"wrote {OUT} valid={payload['up']}/{payload['count']} uncertain={payload['uncertain']}")
     return 0
 
 
