@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T15:38:06Z",
+  "generated_at": "2026-12-09T15:48:32Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
-  "version": "v2.3.0",
+  "version": "v2.4.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
-  "sites": 160,
-  "parses": 45,
+  "sites": 43,
+  "parses": 12,
   "lives": 23,
   "sources": [
     {
@@ -15,8 +15,8 @@
       "group": "pref",
       "url": "http://home.jundie.top:81/top98.json",
       "primary": true,
-      "sites_added": 23,
-      "sites_skipped": 1,
+      "sites_added": 0,
+      "sites_skipped": 24,
       "spider": "http://home.jundie.top:81/jar/top98_1.jar"
     },
     {
@@ -25,8 +25,8 @@
       "group": "back",
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "primary": false,
-      "sites_added": 123,
-      "sites_skipped": 38,
+      "sites_added": 16,
+      "sites_skipped": 145,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
     },
     {
@@ -35,8 +35,8 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
-      "sites_added": 108,
-      "sites_skipped": 4,
+      "sites_added": 0,
+      "sites_skipped": 112,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
     {
@@ -45,8 +45,8 @@
       "group": "back",
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "primary": false,
-      "sites_added": 108,
-      "sites_skipped": 4,
+      "sites_added": 0,
+      "sites_skipped": 112,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/spider.jar"
     },
     {
@@ -55,8 +55,8 @@
       "group": "back",
       "url": "http://550.3vcn.work/wdjyys.json",
       "primary": false,
-      "sites_added": 99,
-      "sites_skipped": 7,
+      "sites_added": 19,
+      "sites_skipped": 87,
       "spider": "http://550.3vcn.work/lib/fan.txt"
     },
     {
@@ -65,8 +65,8 @@
       "group": "back",
       "url": "https://9280.kstore.space/wex.json",
       "primary": false,
-      "sites_added": 96,
-      "sites_skipped": 1,
+      "sites_added": 0,
+      "sites_skipped": 97,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg"
     },
     {
@@ -75,8 +75,8 @@
       "group": "back",
       "url": "http://47.96.82.41:5188/api.json",
       "primary": false,
-      "sites_added": 77,
-      "sites_skipped": 13,
+      "sites_added": 0,
+      "sites_skipped": 90,
       "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
     },
     {
@@ -85,8 +85,8 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/fty.json",
       "primary": false,
-      "sites_added": 47,
-      "sites_skipped": 3,
+      "sites_added": 0,
+      "sites_skipped": 50,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
     },
     {
@@ -95,8 +95,8 @@
       "group": "back",
       "url": "https://tv.203511.xyz/0821.json",
       "primary": false,
-      "sites_added": 15,
-      "sites_skipped": 21,
+      "sites_added": 5,
+      "sites_skipped": 31,
       "spider": "https://tv.203511.xyz/jar/fan.txt"
     },
     {
@@ -105,8 +105,8 @@
       "group": "back",
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
       "primary": false,
-      "sites_added": 31,
-      "sites_skipped": 5,
+      "sites_added": 3,
+      "sites_skipped": 33,
       "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
@@ -115,8 +115,8 @@
       "group": "back",
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "primary": false,
-      "sites_added": 29,
-      "sites_skipped": 5,
+      "sites_added": 1,
+      "sites_skipped": 33,
       "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
@@ -125,8 +125,8 @@
       "group": "back",
       "url": "http://124.223.214.31:8/api.json",
       "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 1,
+      "sites_added": 0,
+      "sites_skipped": 2,
       "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
     },
     {
@@ -135,8 +135,8 @@
       "group": "back",
       "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
       "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 0,
+      "sites_added": 0,
+      "sites_skipped": 1,
       "spider": "https://img2.gelonghui.com/library/e2693-9aa941a0-f96a-40c2-ac23-e6af358d19a7.png"
     }
   ],
