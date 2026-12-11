@@ -13,16 +13,8 @@
       "name": "潇洒"
     },
     {
-      "url": "https://tv.203511.xyz/0821.json",
-      "name": "荐片"
-    },
-    {
       "url": "https://qist.wyfc.qzz.io/fty.json",
       "name": "饭太硬"
-    },
-    {
-      "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
-      "name": "ok线路2"
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
@@ -33,35 +25,43 @@
       "name": "潇洒Github备用"
     },
     {
+      "url": "https://tv.203511.xyz/0821.json",
+      "name": "荐片"
+    },
+    {
+      "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
+      "name": "ok线路2"
+    },
+    {
       "url": "https://9280.kstore.space/wex.json",
       "name": "牛儿"
-    },
-    {
-      "url": "https://9280.kstore.space/newwex.json",
-      "name": "牛二"
-    },
-    {
-      "url": "http://47.96.82.41:5188/api.json",
-      "name": "软件内置源"
     },
     {
       "url": "http://124.223.214.31:8/api.json",
       "name": "my interface"
     },
     {
-      "url": "http://550.3vcn.work/wdjyys.json",
-      "name": "金鹰"
-    },
-    {
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "name": "二月红接口"
+      "url": "https://9280.kstore.space/newwex.json",
+      "name": "牛二"
     },
     {
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
       "name": "1号VIP源"
+    },
+    {
+      "url": "http://550.3vcn.work/wdjyys.json",
+      "name": "金鹰"
+    },
+    {
+      "url": "http://47.96.82.41:5188/api.json",
+      "name": "软件内置源"
+    },
+    {
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "name": "二月红接口"
     }
   ],
   "version": "v2.5.0",
-  "generated_at": "2026-12-10T07:24:59Z",
+  "generated_at": "2026-12-11T05:26:20Z",
   "note": "仅收录检测时 HTTP 正常且包含有效 sites 配置的接口；不代表每条影视播放线路均可播放。"
 }
