@@ -153,36 +153,6 @@
       "playerType": 2
     },
     {
-      "key": "tv_back-034_金蝉采集",
-      "name": "影视 • 金蝉·神秘大佬",
-      "type": 1,
-      "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "tv_back-034_小绵阳采集",
-      "name": "影视 • 小绵阳·神秘大佬",
-      "type": 1,
-      "api": "https://vs.okcdn100.top/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
       "key": "tv_back-034_率率",
       "name": "影视 • 率率[直连]·神秘大佬",
       "type": 1,
@@ -209,6 +179,56 @@
         "大陆综艺",
         "日韩综艺"
       ]
+    },
+    {
+      "key": "tv_back-034_juliang",
+      "name": "影视 • 巨量·神秘大佬",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tv_back-034_wujin",
+      "name": "影视 • 无尽·神秘大佬",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tv_back-034_modu",
+      "name": "影视 • 魔都·神秘大佬",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tv_back-034_zy360",
+      "name": "影视 • 360·神秘大佬",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tv_back-034_zuidazy",
+      "name": "影视 • 最大·神秘大佬",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
     },
     {
       "key": "tv_back-038_zy_金鹰影视点主页切换源",
@@ -530,14 +550,6 @@
       ]
     },
     {
-      "key": "tv_back-034_卧龙资源",
-      "name": "影视 • 卧龙资源[直连]·神秘大佬",
-      "type": 1,
-      "api": "https://wolongzyw.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
       "key": "tv_back-034_U酷资源風",
       "name": "影视 • 尤酷[直连]·神秘大佬",
       "type": 1,
@@ -612,42 +624,6 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       }
-    },
-    {
-      "key": "tv_back-034_789采集",
-      "name": "789采集·神秘大佬",
-      "type": 1,
-      "api": "https://zy.jinchancaiji.com/api.php/provide/vod/",
-      "playUrl": " https://jx.789jiexi.net:4433/?url=",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "电影",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "惊悚片",
-        "犯罪片",
-        "冒险片",
-        "动画片",
-        "悬疑片",
-        "武侠片",
-        "奇幻片",
-        "纪录片",
-        "连续剧",
-        "其他片",
-        "国产剧",
-        "港台剧",
-        "欧美剧",
-        "日韩剧",
-        "其他剧",
-        "动漫",
-        "综艺"
-      ]
     },
     {
       "key": "tv_back-034_百度",
@@ -1261,16 +1237,6 @@
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
     },
     {
-      "name": "migu",
-      "type": 0,
-      "url": "https://develop202.github.io/migu_video/interface.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
       "name": "live",
       "type": 0,
       "url": "https://epg.pw/test_channels.m3u",
@@ -1284,6 +1250,36 @@
       "name": "ipv6",
       "type": 0,
       "url": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/tvboxtv.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "zbds",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "cntv",
+      "type": 0,
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.8.1",
+      "timeout": 20,
+      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    },
+    {
+      "name": "中文",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "playerType": 1,
       "ua": "okhttp/3.8.1",
       "timeout": 20,

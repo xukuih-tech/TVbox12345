@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T05:26:31Z",
+  "generated_at": "2026-12-11T22:58:53Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
   "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
-  "sites": 43,
+  "sites": 44,
   "parses": 12,
-  "lives": 20,
+  "lives": 22,
   "sources": [
     {
       "id": "pref-006",
@@ -25,7 +25,7 @@
       "group": "back",
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "primary": false,
-      "sites_added": 16,
+      "sites_added": 17,
       "sites_skipped": 135,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
     },
