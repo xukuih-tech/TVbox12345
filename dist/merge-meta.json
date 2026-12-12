@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T22:58:53Z",
+  "generated_at": "2026-12-12T13:54:34Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
   "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
-  "sites": 44,
+  "sites": 25,
   "parses": 12,
   "lives": 22,
   "sources": [
@@ -50,16 +50,6 @@
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/spider.jar"
     },
     {
-      "id": "back-038",
-      "name": "金鹰",
-      "group": "back",
-      "url": "http://550.3vcn.work/wdjyys.json",
-      "primary": false,
-      "sites_added": 19,
-      "sites_skipped": 87,
-      "spider": "http://550.3vcn.work/lib/fan.txt"
-    },
-    {
       "id": "back-032",
       "name": "牛儿",
       "group": "back",
@@ -67,7 +57,7 @@
       "primary": false,
       "sites_added": 0,
       "sites_skipped": 97,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
       "id": "back-027",
