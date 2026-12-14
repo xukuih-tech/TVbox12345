@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:22:42Z",
+  "generated_at": "2026-12-14T03:24:38Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
@@ -7,7 +7,7 @@
   "cloud_drive_policy": "exclude_explicit_dependencies",
   "sites": 44,
   "parses": 12,
-  "lives": 22,
+  "lives": 23,
   "sources": [
     {
       "id": "pref-006",
@@ -58,6 +58,16 @@
       "sites_added": 19,
       "sites_skipped": 87,
       "spider": "http://550.3vcn.work/lib/fan.txt"
+    },
+    {
+      "id": "back-030",
+      "name": "摸鱼儿",
+      "group": "back",
+      "url": "https://6800.kstore.vip/fish.json",
+      "primary": false,
+      "sites_added": 0,
+      "sites_skipped": 99,
+      "spider": "https://qiniu.gongxueyun.com/upload/4687120/2026-12-13/leave/772340665_2_1797169239845.jar"
     },
     {
       "id": "back-032",
