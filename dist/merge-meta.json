@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:47:18Z",
+  "generated_at": "2026-12-16T01:58:38Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
@@ -67,7 +67,7 @@
       "primary": false,
       "sites_added": 0,
       "sites_skipped": 101,
-      "spider": "https://qiniu.gongxueyun.com/upload/8490766/2026-12-14/avatar/559181199_5_1797264407685.jar"
+      "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar"
     },
     {
       "id": "back-032",
@@ -77,7 +77,7 @@
       "primary": false,
       "sites_added": 0,
       "sites_skipped": 97,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg"
     },
     {
       "id": "back-027",
