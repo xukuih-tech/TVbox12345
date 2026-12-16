@@ -1,7 +1,7 @@
 {
   "name": "TVbox12345 自动检测接口",
   "version": "v2.5.0",
-  "generated_at": "2026-12-16T16:47:19Z",
+  "generated_at": "2026-12-16T23:49:01Z",
   "summary": {
     "total": 38,
     "valid": 16,
@@ -18,7 +18,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 798,
+      "ms": 369,
       "kind": "tvbox_config",
       "detail": "97/97 site entries have name/key and api",
       "error": ""
@@ -32,7 +32,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 353,
+      "ms": 207,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -46,7 +46,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 4,
+      "ms": 9,
       "kind": "error",
       "detail": "",
       "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 4-6: ordinal not in range(256)"
@@ -74,7 +74,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 769,
+      "ms": 676,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -88,7 +88,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 976,
+      "ms": 839,
       "kind": "tvbox_config",
       "detail": "24/24 site entries have name/key and api",
       "error": ""
@@ -102,7 +102,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 378,
+      "ms": 301,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -116,7 +116,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 236,
+      "ms": 224,
       "kind": "error",
       "detail": "",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
@@ -130,7 +130,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 589,
+      "ms": 298,
       "kind": "error",
       "detail": "",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
@@ -144,7 +144,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 571,
+      "ms": 529,
       "kind": "error",
       "detail": "",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--sdds-rp5imh.v.nxog.top'. (_ssl.c:1011)>"
@@ -158,7 +158,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 204,
+      "ms": 163,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -172,7 +172,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 1798,
+      "ms": 1411,
       "kind": "tvbox_config",
       "detail": "34/34 site entries have name/key and api",
       "error": ""
@@ -200,7 +200,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 620,
+      "ms": 624,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -214,7 +214,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 822,
+      "ms": 504,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -228,7 +228,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 330,
+      "ms": 188,
       "kind": "tvbox_config",
       "detail": "50/50 site entries have name/key and api",
       "error": ""
@@ -242,7 +242,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 195,
+      "ms": 73,
       "kind": "tvbox_config",
       "detail": "111/111 site entries have name/key and api",
       "error": ""
@@ -256,7 +256,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 795,
+      "ms": 344,
       "kind": "tvbox_config",
       "detail": "97/97 site entries have name/key and api",
       "error": ""
@@ -270,7 +270,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 1056,
+      "ms": 851,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -284,7 +284,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 1683,
+      "ms": 1210,
       "kind": "error",
       "detail": "",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -298,7 +298,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 658,
+      "ms": 387,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -312,7 +312,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 1651,
+      "ms": 2040,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -326,7 +326,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 221,
+      "ms": 294,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -340,7 +340,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 238,
+      "ms": 106,
       "kind": "tvbox_config",
       "detail": "36/36 site entries have name/key and api",
       "error": ""
@@ -354,7 +354,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 379,
+      "ms": 358,
       "kind": "tvbox_config",
       "detail": "2/2 site entries have name/key and api",
       "error": ""
@@ -368,7 +368,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 1232,
+      "ms": 1000,
       "kind": "tvbox_config",
       "detail": "36/36 site entries have name/key and api",
       "error": ""
@@ -382,7 +382,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 594,
+      "ms": 578,
       "kind": "tvbox_config",
       "detail": "90/90 site entries have name/key and api",
       "error": ""
@@ -396,7 +396,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 80,
+      "ms": 139,
       "kind": "tvbox_config",
       "detail": "1/1 site entries have name/key and api",
       "error": ""
@@ -410,7 +410,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 43,
+      "ms": 29,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -424,7 +424,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 723,
+      "ms": 350,
       "kind": "tvbox_config",
       "detail": "101/101 site entries have name/key and api",
       "error": ""
@@ -438,7 +438,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 658,
+      "ms": 1003,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -452,7 +452,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 490,
+      "ms": 355,
       "kind": "tvbox_config",
       "detail": "97/97 site entries have name/key and api",
       "error": ""
@@ -466,7 +466,7 @@
       "ok": false,
       "state": "invalid",
       "status": 200,
-      "ms": 209,
+      "ms": 99,
       "kind": "invalid",
       "detail": "response is not valid JSON",
       "error": ""
@@ -480,7 +480,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 274,
+      "ms": 116,
       "kind": "tvbox_config",
       "detail": "152/152 site entries have name/key and api",
       "error": ""
@@ -494,7 +494,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 182,
+      "ms": 151,
       "kind": "tvbox_config",
       "detail": "111/111 site entries have name/key and api",
       "error": ""
@@ -508,7 +508,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 40,
+      "ms": 440,
       "kind": "error",
       "detail": "",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -522,7 +522,7 @@
       "ok": false,
       "state": "invalid",
       "status": 0,
-      "ms": 1081,
+      "ms": 1026,
       "kind": "error",
       "detail": "",
       "error": "HTTPError: HTTP Error 418: "
@@ -536,7 +536,7 @@
       "ok": true,
       "state": "valid",
       "status": 200,
-      "ms": 1351,
+      "ms": 945,
       "kind": "tvbox_config",
       "detail": "106/106 site entries have name/key and api",
       "error": ""
