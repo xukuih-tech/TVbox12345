@@ -1355,7 +1355,7 @@
     {
       "name": "港澳台",
       "type": 0,
-      "url": "http://rihou.cc:567/gggg.nzk",
+      "url": "http://62.210.89.250:24696/?list=txt",
       "playerType": 1
     },
     {
@@ -1382,6 +1382,12 @@
       "name": "16万•MV",
       "type": 0,
       "url": "https://gh.tryxd.cn/raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt"
+    },
+    {
+      "name": "港澳台",
+      "type": 0,
+      "url": "http://rihou.cc:567/gggg.nzk",
+      "playerType": 1
     },
     {
       "name": "综合直播（每日检测）",
