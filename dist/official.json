@@ -112,17 +112,6 @@
       "hide": 1
     },
     {
-      "key": "tv_back-034_电影天堂",
-      "name": "影视 • 电影天堂·神秘大佬",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
       "key": "tv_back-034_天涯采集",
       "name": "影视 • 天涯·神秘大佬",
       "type": 1,
@@ -156,7 +145,7 @@
       "key": "tv_back-034_率率",
       "name": "影视 • 率率[直连]·神秘大佬",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -485,7 +474,7 @@
       "key": "tv_back-034_量子",
       "name": "影视 • 量子[直连]·神秘大佬",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "categories": [
         "动作片",
@@ -553,7 +542,7 @@
       "key": "tv_back-034_U酷资源風",
       "name": "影视 • 尤酷[直连]·神秘大佬",
       "type": 1,
-      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
       "searchable": 1,
       "categories": [
         "综艺",
@@ -655,7 +644,7 @@
       "key": "tv_back-034_暴風",
       "name": "影视 • 暴風[直连]·神秘大佬",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "changeable": 1
     },
@@ -918,7 +907,7 @@
       "key": "tv_back-034_索尼",
       "name": "影视 • 索尼[直连]·神秘大佬",
       "type": 0,
-      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "categories": [
         "动作片",

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T03:54:23Z",
+  "generated_at": "2026-12-20T11:43:56Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
   "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
-  "sites": 44,
+  "sites": 43,
   "parses": 12,
   "lives": 25,
   "sources": [
