@@ -1,20 +1,30 @@
 {
-  "generated_at": "2026-12-26T04:52:03Z",
+  "generated_at": "2026-12-26T12:33:40Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
-  "primary": "神秘大佬",
+  "primary": "俊哥",
   "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
   "sites": 43,
   "parses": 12,
-  "lives": 24,
+  "lives": 27,
   "sources": [
+    {
+      "id": "pref-006",
+      "name": "俊哥",
+      "group": "pref",
+      "url": "http://home.jundie.top:81/top98.json",
+      "primary": true,
+      "sites_added": 0,
+      "sites_skipped": 24,
+      "spider": "http://home.jundie.top:81/jar/top98_1.jar"
+    },
     {
       "id": "back-034",
       "name": "神秘大佬",
       "group": "back",
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
-      "primary": true,
+      "primary": false,
       "sites_added": 17,
       "sites_skipped": 137,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
