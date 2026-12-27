@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T12:46:05Z",
+  "generated_at": "2026-12-27T21:56:27Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
-  "primary": "俊哥",
+  "primary": "小盒子",
   "version": "v2.5.0",
   "cloud_drive_policy": "exclude_explicit_dependencies",
   "sites": 43,
@@ -10,11 +10,21 @@
   "lives": 27,
   "sources": [
     {
+      "id": "pref-007",
+      "name": "小盒子",
+      "group": "pref",
+      "url": "http://xhztv.top/xhz",
+      "primary": true,
+      "sites_added": 0,
+      "sites_skipped": 123,
+      "spider": "http://150.158.52.248/tgyg/spider.jar"
+    },
+    {
       "id": "pref-006",
       "name": "俊哥",
       "group": "pref",
       "url": "http://home.jundie.top:81/top98.json",
-      "primary": true,
+      "primary": false,
       "sites_added": 0,
       "sites_skipped": 24,
       "spider": "http://home.jundie.top:81/jar/top98_1.jar"
@@ -66,8 +76,8 @@
       "url": "https://6800.kstore.vip/fish.json",
       "primary": false,
       "sites_added": 0,
-      "sites_skipped": 101,
-      "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar"
+      "sites_skipped": 100,
+      "spider": "https://qiniu.gongxueyun.com/upload/5077494/2026-12-27/leave/354761303_2_1798397097418.jar"
     },
     {
       "id": "back-032",
