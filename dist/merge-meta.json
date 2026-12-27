@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:40:00Z",
+  "generated_at": "2026-12-27T12:46:05Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "俊哥",
@@ -26,7 +26,7 @@
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "primary": false,
       "sites_added": 17,
-      "sites_skipped": 137,
+      "sites_skipped": 136,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
     },
     {
@@ -36,7 +36,7 @@
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
       "sites_added": 0,
-      "sites_skipped": 112,
+      "sites_skipped": 111,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "primary": false,
       "sites_added": 0,
-      "sites_skipped": 112,
+      "sites_skipped": 111,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/spider.jar"
     },
     {
