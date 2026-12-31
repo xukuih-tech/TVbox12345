@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:54:42Z",
+  "generated_at": "2026-12-31T05:18:30Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "小盒子",
@@ -36,7 +36,7 @@
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "primary": false,
       "sites_added": 17,
-      "sites_skipped": 136,
+      "sites_skipped": 141,
       "spider": "https://g.33445500.xyz/https:/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar"
     },
     {
